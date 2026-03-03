@@ -1,0 +1,191 @@
+{
+  "common": {
+    "appName": "RabbitMQ Simulator",
+    "loading": "Loading...",
+    "error": "Error",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "duplicate": "Duplicate",
+    "edit": "Edit",
+    "add": "Add",
+    "remove": "Remove",
+    "reset": "Reset",
+    "undo": "Undo",
+    "redo": "Redo"
+  },
+  "nodes": {
+    "producer": "Producer",
+    "exchange": "Exchange",
+    "queue": "Queue",
+    "consumer": "Consumer",
+    "newNode": "New {type}",
+    "editName": "Edit Name",
+    "nodeName": "Node Name"
+  },
+  "exchangeTypes": {
+    "direct": "Direct",
+    "fanout": "Fanout",
+    "topic": "Topic",
+    "headers": "Headers",
+    "selectType": "Select Type"
+  },
+  "toolbar": {
+    "title": "Tools",
+    "addProducer": "Add Producer",
+    "addExchange": "Add Exchange",
+    "addQueue": "Add Queue",
+    "addConsumer": "Add Consumer",
+    "templates": "Templates",
+    "grid": "Grid",
+    "snap": "Snap to Grid",
+    "zoomIn": "Zoom In",
+    "zoomOut": "Zoom Out",
+    "resetView": "Reset View",
+    "clearCanvas": "Clear Canvas"
+  },
+  "templates": {
+    "title": "Templates",
+    "workQueue": "Work Queue",
+    "workQueueDesc": "One producer, one queue, multiple consumers",
+    "pubSub": "Pub/Sub (Fanout)",
+    "pubSubDesc": "Broadcast messages to all queues",
+    "directRouting": "Direct Routing",
+    "directRoutingDesc": "Route by exact routing key",
+    "topicRouting": "Topic Routing",
+    "topicRoutingDesc": "Route by wildcard patterns",
+    "headersRouting": "Headers Routing",
+    "headersRoutingDesc": "Route by header key/value pairs"
+  },
+  "properties": {
+    "title": "Properties",
+    "name": "Name",
+    "type": "Type",
+    "routingKey": "Routing Key",
+    "bindingKey": "Binding Key",
+    "headers": "Headers",
+    "addHeader": "Add Header",
+    "key": "Key",
+    "value": "Value",
+    "autoAck": "Auto ACK",
+    "prefetch": "Prefetch Count",
+    "durable": "Durable",
+    "exclusive": "Exclusive",
+    "autoDelete": "Auto Delete",
+    "deadLetterExchange": "Dead Letter Exchange",
+    "deadLetterQueue": "Dead Letter Queue"
+  },
+  "bindings": {
+    "title": "Bindings",
+    "addBinding": "Add Binding",
+    "noBindings": "No bindings configured",
+    "routingKey": "Routing Key",
+    "arguments": "Arguments"
+  },
+  "messages": {
+    "title": "Messages",
+    "send": "Send Message",
+    "payload": "Payload",
+    "routingKey": "Routing Key",
+    "headers": "Headers",
+    "addHeader": "Add Header",
+    "sendMessage": "Send",
+    "pending": "Pending",
+    "processing": "Processing...",
+    "delivered": "Delivered",
+    "acked": "Acknowledged",
+    "nacked": "NACKed",
+    "retry": "Retry",
+    "deadLettered": "Dead Lettered",
+    "clearQueue": "Clear Queue",
+    "messageCount": "{count} message(s)",
+    "emptyQueue": "Queue is empty"
+  },
+  "simulation": {
+    "status": "Status",
+    "running": "Running",
+    "paused": "Paused",
+    "stopped": "Stopped",
+    "speed": "Speed",
+    "slow": "Slow",
+    "normal": "Normal",
+    "fast": "Fast"
+  },
+  "shortcuts": {
+    "title": "Keyboard Shortcuts",
+    "spaceDrag": "Space + Drag: Pan canvas",
+    "delete": "Delete: Remove selected",
+    "ctrlD": "Ctrl/Cmd + D: Duplicate",
+    "ctrlZ": "Ctrl/Cmd + Z: Undo",
+    "ctrlShiftZ": "Ctrl/Cmd + Shift + Z: Redo",
+    "ctrl0": "Ctrl/Cmd + 0: Reset zoom",
+    "shiftClick": "Shift + Click: Multi-select",
+    "esc": "Esc: Deselect all"
+  },
+  "learn": {
+    "title": "Learn RabbitMQ",
+    "subtitle": "Understanding Message Queuing Concepts",
+    "sections": {
+      "introduction": {
+        "title": "Introduction",
+        "content": "RabbitMQ is a message broker software that accepts messages from applications and delivers them to consumers. It's like a post office for your applications."
+      },
+      "producer": {
+        "title": "Producer",
+        "content": "A producer is a sender application that creates and sends messages to an exchange. Producers don't know which queues will receive the messages."
+      },
+      "exchange": {
+        "title": "Exchange",
+        "content": "Exchanges receive messages from producers and route them to queues based on rules called bindings. There are four types of exchanges.",
+        "types": {
+          "direct": "Direct: Routes messages to queues where the binding key exactly matches the routing key.",
+          "fanout": "Fanout: Routes messages to all bound queues, ignoring routing keys. Fastest exchange type.",
+          "topic": "Topic: Routes messages based on wildcard pattern matching. Use * for one word and # for zero or more words.",
+          "headers": "Headers: Routes messages based on header key/value pairs instead of routing keys."
+        }
+      },
+      "queue": {
+        "title": "Queue",
+        "content": "Queues are buffers that store messages. They're like mailboxes where messages wait until a consumer is ready to process them."
+      },
+      "consumer": {
+        "title": "Consumer",
+        "content": "Consumers are receiver applications that process messages from queues. They can acknowledge messages to confirm processing."
+      },
+      "bindings": {
+        "title": "Bindings & Routing",
+        "content": "Bindings connect exchanges to queues. They can include a routing key that determines which messages are routed to the queue."
+      },
+      "ack": {
+        "title": "Acknowledgments",
+        "content": "ACK confirms a message was processed successfully. NACK indicates failure and can trigger retry or dead-lettering.",
+        "autoAck": "Auto ACK: Messages are acknowledged immediately upon delivery.",
+        "manualAck": "Manual ACK: Consumer must explicitly acknowledge each message."
+      },
+      "dlq": {
+        "title": "Dead Letter Queue",
+        "content": "A Dead Letter Queue (DLQ) stores messages that couldn't be processed. Messages go to DLQ after max retries or TTL expiration."
+      }
+    }
+  },
+  "contextMenu": {
+    "edit": "Edit Properties",
+    "duplicate": "Duplicate",
+    "delete": "Delete",
+    "addBinding": "Add Binding",
+    "sendMessage": "Send Message",
+    "ackAll": "ACK All",
+    "nackAll": "NACK All"
+  },
+  "toasts": {
+    "nodeAdded": "Node added successfully",
+    "nodeDeleted": "Node deleted",
+    "connectionCreated": "Connection created",
+    "connectionDeleted": "Connection deleted",
+    "messageSent": "Message sent",
+    "messageAcked": "Message acknowledged",
+    "messageNacked": "Message nacked",
+    "templateLoaded": "Template loaded"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "common": {
+    "appName": "Simulador RabbitMQ",
+    "loading": "Cargando...",
+    "error": "Error",
+    "close": "Cerrar",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "duplicate": "Duplicar",
+    "edit": "Editar",
+    "add": "Agregar",
+    "remove": "Eliminar",
+    "reset": "Restablecer",
+    "undo": "Deshacer",
+    "redo": "Rehacer"
+  },
+  "nodes": {
+    "producer": "Productor",
+    "exchange": "Exchange",
+    "queue": "Cola",
+    "consumer": "Consumidor",
+    "newNode": "Nuevo {type}",
+    "editName": "Editar Nombre",
+    "nodeName": "Nombre del Nodo"
+  },
+  "exchangeTypes": {
+    "direct": "Direct",
+    "fanout": "Fanout",
+    "topic": "Topic",
+    "headers": "Headers",
+    "selectType": "Seleccionar Tipo"
+  },
+  "toolbar": {
+    "title": "Herramientas",
+    "addProducer": "Agregar Productor",
+    "addExchange": "Agregar Exchange",
+    "addQueue": "Agregar Cola",
+    "addConsumer": "Agregar Consumidor",
+    "templates": "Plantillas",
+    "grid": "Cuadrícula",
+    "snap": "Ajustar a Cuadrícula",
+    "zoomIn": "Acercar",
+    "zoomOut": "Alejar",
+    "resetView": "Restablecer Vista",
+    "clearCanvas": "Limpiar Canvas"
+  },
+  "templates": {
+    "title": "Plantillas",
+    "workQueue": "Work Queue",
+    "workQueueDesc": "Un productor, una cola, múltiples consumidores",
+    "pubSub": "Pub/Sub (Fanout)",
+    "pubSubDesc": "Difusión de mensajes a todas las colas",
+    "directRouting": "Enrutamiento Direct",
+    "directRoutingDesc": "Enrutamiento por clave exacta",
+    "topicRouting": "Enrutamiento Topic",
+    "topicRoutingDesc": "Enrutamiento por patrones wildcard",
+    "headersRouting": "Enrutamiento Headers",
+    "headersRoutingDesc": "Enrutamiento por pares clave/valor de headers"
+  },
+  "properties": {
+    "title": "Propiedades",
+    "name": "Nombre",
+    "type": "Tipo",
+    "routingKey": "Clave de Enrutamiento",
+    "bindingKey": "Clave de Binding",
+    "headers": "Headers",
+    "addHeader": "Agregar Header",
+    "key": "Clave",
+    "value": "Valor",
+    "autoAck": "ACK Automático",
+    "prefetch": "Conteo de Prefetch",
+    "durable": "Duradero",
+    "exclusive": "Exclusivo",
+    "autoDelete": "Eliminación Automática",
+    "deadLetterExchange": "Dead Letter Exchange",
+    "deadLetterQueue": "Dead Letter Queue"
+  },
+  "bindings": {
+    "title": "Bindings",
+    "addBinding": "Agregar Binding",
+    "noBindings": "Sin bindings configurados",
+    "routingKey": "Clave de Enrutamiento",
+    "arguments": "Argumentos"
+  },
+  "messages": {
+    "title": "Mensajes",
+    "send": "Enviar Mensaje",
+    "payload": "Contenido",
+    "routingKey": "Clave de Enrutamiento",
+    "headers": "Headers",
+    "addHeader": "Agregar Header",
+    "sendMessage": "Enviar",
+    "pending": "Pendiente",
+    "processing": "Procesando...",
+    "delivered": "Entregado",
+    "acked": "Confirmado",
+    "nacked": "NACKed",
+    "retry": "Reintentar",
+    "deadLettered": "Dead Lettered",
+    "clearQueue": "Limpiar Cola",
+    "messageCount": "{count} mensaje(s)",
+    "emptyQueue": "Cola vacía"
+  },
+  "simulation": {
+    "status": "Estado",
+    "running": "Ejecutando",
+    "paused": "Pausado",
+    "stopped": "Detenido",
+    "speed": "Velocidad",
+    "slow": "Lento",
+    "normal": "Normal",
+    "fast": "Rápido"
+  },
+  "shortcuts": {
+    "title": "Atajos de Teclado",
+    "spaceDrag": "Space + Arrastrar: Mover canvas",
+    "delete": "Delete: Eliminar seleccionado",
+    "ctrlD": "Ctrl/Cmd + D: Duplicar",
+    "ctrlZ": "Ctrl/Cmd + Z: Deshacer",
+    "ctrlShiftZ": "Ctrl/Cmd + Shift + Z: Rehacer",
+    "ctrl0": "Ctrl/Cmd + 0: Restablecer zoom",
+    "shiftClick": "Shift + Clic: Multi-selección",
+    "esc": "Esc: Deseleccionar todo"
+  },
+  "learn": {
+    "title": "Aprende RabbitMQ",
+    "subtitle": "Entendiendo Conceptos de Message Queuing",
+    "sections": {
+      "introduction": {
+        "title": "Introducción",
+        "content": "RabbitMQ es un software de message broker que acepta mensajes de aplicaciones y los entrega a consumidores. Es como una oficina de correos para tus aplicaciones."
+      },
+      "producer": {
+        "title": "Productor",
+        "content": "Un productor es una aplicación remitente que crea y envía mensajes a una exchange. Los productores no saben qué colas recibirán los mensajes."
+      },
+      "exchange": {
+        "title": "Exchange",
+        "content": "Las exchanges reciben mensajes de productores y los enrutan a colas basadas en reglas llamadas bindings. Hay cuatro tipos de exchanges.",
+        "types": {
+          "direct": "Direct: Enruta mensajes a colas donde la binding key coincide exactamente con la routing key.",
+          "fanout": "Fanout: Enruta mensajes a todas las colas vinculadas, ignorando routing keys. Tipo de exchange más rápido.",
+          "topic": "Topic: Enruta mensajes basado en patrones wildcard. Usa * para una palabra y # para cero o más palabras.",
+          "headers": "Headers: Enruta mensajes basado en pares clave/valor de headers en lugar de routing keys."
+        }
+      },
+      "queue": {
+        "title": "Cola",
+        "content": "Las colas son buffers que almacenan mensajes. Son como buzones donde los mensajes esperan hasta que un consumidor esté listo para procesarlos."
+      },
+      "consumer": {
+        "title": "Consumidor",
+        "content": "Los consumidores son aplicaciones receptoras que procesan mensajes de las colas. Pueden confirmar mensajes para confirmar el procesamiento."
+      },
+      "bindings": {
+        "title": "Bindings y Enrutamiento",
+        "content": "Los bindings conectan exchanges a colas. Pueden incluir una routing key que determina qué mensajes se enrutan a la cola."
+      },
+      "ack": {
+        "title": "Confirmaciones",
+        "content": "ACK confirma que un mensaje fue procesado exitosamente. NACK indica fallo y puede activar retry o dead-lettering.",
+        "autoAck": "Auto ACK: Los mensajes se confirman inmediatamente después de la entrega.",
+        "manualAck": "Manual ACK: El consumidor debe confirmar explícitamente cada mensaje."
+      },
+      "dlq": {
+        "title": "Dead Letter Queue",
+        "content": "Una Dead Letter Queue (DLQ) almacena mensajes que no pudieron ser procesados. Los mensajes van a DLQ después del máximo de retries o expiración del TTL."
+      }
+    }
+  },
+  "contextMenu": {
+    "edit": "Editar Propiedades",
+    "duplicate": "Duplicar",
+    "delete": "Eliminar",
+    "addBinding": "Agregar Binding",
+    "sendMessage": "Enviar Mensaje",
+    "ackAll": "ACK Todas",
+    "nackAll": "NACK Todas"
+  },
+  "toasts": {
+    "nodeAdded": "Nodo agregado exitosamente",
+    "nodeDeleted": "Nodo eliminado",
+    "connectionCreated": "Conexión creada",
+    "connectionDeleted": "Conexión eliminada",
+    "messageSent": "Mensaje enviado",
+    "messageAcked": "Mensaje confirmado",
+    "messageNacked": "Mensaje nacked",
+    "templateLoaded": "Plantilla cargada"
+  }
+}
